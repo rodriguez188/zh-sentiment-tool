@@ -3,7 +3,7 @@
 一个适合新手的中文情感分析小项目：输入一段中文文本，判断它是**积极、消极还是中性**，并列出命中的情感词。
 
 - 代码仓库：GitHub [@rodriguez188](https://github.com/rodriguez188)
-- 在线演示：Hugging Face [@rodriguez188](https://huggingface.co/rodriguez188)（Space 上线后在此更新链接）
+- 在线演示：[Hugging Face Space](https://huggingface.co/spaces/rodriguez188/zh-sentiment-tool)（[@rodriguez188](https://huggingface.co/rodriguez188)）
 
 ## 快速开始
 
@@ -36,7 +36,7 @@ python -m pytest test_sentiment.py
 
 ## 原理
 
-v0.1 使用手工整理的情感词典进行打分，并处理简单的否定词（如「不好」会判为消极）。词典方法简单透明，适合学习；缺点是覆盖有限、无法理解上下文。
+v0.1 使用手工整理的情感词典进行打分，并处理否定短语（如「不好」「不太好」会判为消极，「没问题」会判为积极）。词典方法简单透明，适合学习；缺点是覆盖有限、无法理解上下文。
 
 ## 路线图
 
