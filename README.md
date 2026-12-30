@@ -45,6 +45,16 @@ v0.1 使用手工整理的情感词典进行打分，并处理否定短语（如
 - [ ] v0.3 支持批量分析（上传 CSV，输出每行情感）
 - [ ] v0.4 收集真实评论做一个小型测试集，统计准确率
 
+## Benchmark (v0.2 preparation)
+
+`examples.jsonl` holds 36 balanced examples (12 positive / 12 negative / 12 neutral), including context-dependent cases that a word-list method is expected to miss. Run the lexicon baseline with:
+
+```bash
+python evaluate.py
+```
+
+Current lexicon result: 31/36 = 86.1%. The 5 misses are all context-dependent sentences predicted as neutral. In v0.2 the same set will be run through a Hugging Face Chinese sentiment model so the two methods can be compared on identical inputs.
+
 ## 许可证
 
 MIT
